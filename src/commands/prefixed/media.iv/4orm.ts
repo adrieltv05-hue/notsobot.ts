@@ -31,7 +31,7 @@ ffmpeg -loglevel error -i $FILE_1 -stream_loop -1 -i $WAV_2 -af volume=2 -map 0:
           `${COMMAND_NAME} notsobot 1`,
         ],
         id: Formatter.Commands.MediaIVManipulationTVSimulator.COMMAND_ID,
-        usage: '?<emoji,user:id|mention|name,url> (-detailzoom <float>) (-linesync <float>) (-vertical)',
+        usage: '?<emoji,user:id|mention|name,url> (1 - 32)
       },
     });
   }
